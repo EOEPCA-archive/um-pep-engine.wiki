@@ -26,18 +26,18 @@ The parameters that are accepted, and their meaning, are as follows:
 For simplicity, docker is the best approach to run. First build the image (make sure you are in the folder where Dockerfile is):
 
 ```sh
-docker build -t nextgeoss-pep .
+docker build -t um-pep-engine .
 ```
 
 Then simply run:
 ```sh
-docker run -p 5566:5566 -d nextgeoss-pep
+docker run -p 5566:5566 -d um-pep-engine
 ```
 
 If by any reason you are unable to bind port 5566, you can use a different one:
 
 ```sh
-docker run -p <desired-port>:5566 -d nextgeoss-pep
+docker run -p <desired-port>:5566 -d um-pep-engine
 ```
 
 If this is running in a development environment without proper DNS setup, add the following to your docker run command:
