@@ -23,34 +23,11 @@ The parameters that are accepted, and their meaning, are as follows:
 
 ## Usage & functionality
 
-For simplicity, docker is the best approach to run. First build the image (make sure you are in the folder where Dockerfile is):
+For simplicity, docker is the best approach to run. Using Docker-Compose it is possible to both build and run the PEP and its default persistence method (MongoDB) pointing towards the configured endpoints:
 
 ```sh
-docker build -t um-pep-engine .
+docker-compose up
 ```
 
-Then simply run:
-```sh
-docker run -p 5566:5566 -d um-pep-engine
-```
-
-If by any reason you are unable to bind port 5566, you can use a different one:
-
-```sh
-docker run -p <desired-port>:5566 -d um-pep-engine
-```
-
-If this is running in a development environment without proper DNS setup, add the following to your docker run command:
-```sh
---add-host <auth-server-dns>:<your-ip>
-```
-
-Where **configured-port** is the port configured inside the config.json file inside the image. The default image is called **eoepca/um-pep-engine:latest**. In addition to this, it is possible to override configuration parameters through Docker Environment variables.
-
-If this is running in a development environment without proper DNS setup, add the following to your docker run command:
-```sh
---add-host <auth-server-dns>:<your-ip>
-```
-
-When launched, the PEP will answer to all requests that start with the configured path. These answers will come in the form of UUMA tickets (if there are no RPT provided, or an invalid one is used).
-In case the request is accompained by an "Authorization: Bearer <valid_RPT>", the PEP will make a request to the resource server, for the resource located exactly at the path requested (minus the configured at config), and return the resource's server answer.
+When launched, the PEP will answer to all requests that start with the configured path. These answers will come in the form of UMA tickets (if there are no RPT provided, or an invalid one is used).
+In case the request is accompanied by an "Authorization: Bearer <valid_RPT>", the PEP will make a request to the resource server, for the resource located exactly at the path requested (minus the configured at config), and return the resource's server answer.
