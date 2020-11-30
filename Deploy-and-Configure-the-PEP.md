@@ -31,3 +31,23 @@ docker-compose up
 
 When launched, the PEP will answer to all requests that start with the configured path. These answers will come in the form of UMA tickets (if there are no RPT provided, or an invalid one is used).
 In case the request is accompanied by an "Authorization: Bearer <valid_RPT>", the PEP will make a request to the resource server, for the resource located exactly at the path requested (minus the configured at config), and return the resource's server answer.
+
+
+## Deployment using Helm Charts
+
+### Pre-requisites
+
+Installed Helm v2 ([Official installation guide](https://v2.helm.sh/docs/using_helm/))
+
+Installed Minikube (Can be achieved by following the instructions in the main [EOEPCA Repository](https://github.com/EOEPCA/eoepca))
+
+### Configuration
+
+The global values used in the definition of the charts can be modified in the [values.yaml](https://github.com/EOEPCA/um-pep-engine/blob/develop/charts/pep-engine/values.yaml) of the chart definition.
+
+### Installation
+
+In order to deploy this repository with Helm Charts is needed to navigate to the ```/charts``` path within the repo.
+Run the following command specifying the name of the release:
+
+```sudo helm install --name myRelease ./pep-engine/```
