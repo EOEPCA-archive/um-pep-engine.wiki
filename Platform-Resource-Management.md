@@ -2,6 +2,33 @@ The API will expose an endpoint to interact with the protected resource referenc
 
 This check will retrieve the UUID for the user and insert it on the data model of the resource storage, so when any call is made against a resource, the API will double check if the UUID of the requester matches the one associated to the resource in order to operate against it.
 
+## Management Scripts
+
+Operators and Administrators of PEP Instances can utilize helper tools available in PEP containers since release 0.3. This can be achieved by attaching to the PEP container (or pod if using Kubernetes).
+
+```text
+usage: management_tools [-h] [-u USER] [-r RESOURCE] [-a] action
+
+Operational management of resources.
+
+positional arguments:
+  action                Operation to perform: list/remove
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -u USER, --user USER  Filter action by user ID (uuid)
+  -r RESOURCE, --resource RESOURCE
+                        Filter action by resource ID (uuid)
+  -a, --all             Apply action to all resources.
+```
+
+Examples of use are
+
+```
+kubectl exec -it <pod_name> management_tools list --all
+docker exec -it <container_name> management_tools list --all
+```
+
 ## Demonstration Scripts
 
 Testing and Demo for the validation with OAuth/OIDC:
