@@ -3,8 +3,8 @@ When launched, the PEP will answer to all requests that start with the configure
 In case the request is accompained by an "Authorization: Bearer <valid_RPT>", the PEP will make a request to the resource server, for the resource located exactly at the path requested (removing the proxy prefix), and return the resource's server answer.
 
 Examples, given the example values of:
-- Proxy Prefix Path configured: "/ades"
-- PEP is at pep.domain.com/ades/
+- Proxy port configured: 5566
+- PEP is at pep.domain.com
 - Resource server is at remote.server.com
 
 | Token | Request to PEP | PEP Action | PEP answer |
