@@ -23,12 +23,16 @@ In this guide, we assume using a locally packaged Policy Enforcement Point (PEP)
 
 ## Pre-Requirements
 
-The PEP service is a component that runs ad-hoc to each Platform Resource Server and enforces policy-based access control, allowing Resource Owners, and Resource Servers to register and manage their Platform resources (endpoints, operations, offerings...).
-
 The PEP can serve as a self-standing capabilities catalogue but, in order to intercept and enforce policy-based access control based on UMA the following endpoints need to be configured:
 
 * OIDC and UMA Endpoints (exposed by a Login Service), enabling ticket generation and Policy Enforcement
 
 If you do not have these endpoints available, please follow the Login Service wiki to setup a dedicated instance.
+
+## Description
+
+The PEP service is a component that runs ad-hoc to each Platform Resource Server and enforces policy-based access control, allowing Resource Owners, and Resource Servers to register and manage their Platform resources (endpoints, operations, offerings...).
+
+
 
 > ⏭️ Next step: [Deploy and Configure the PEP](Deploy-And-Configure-the-PEP)
