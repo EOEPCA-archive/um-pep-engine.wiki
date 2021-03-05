@@ -63,3 +63,51 @@ curl -XGET https://<HOSTNAME>/resources -H 'Content-Type: application/json, Auth
 ```shell script
 curl -XPOST https://<HOSTNAME>/resources -d '{ "resource_scopes":[ "Authenticated"], "icon_uri": "/test", "name":"Test Service"}' -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
 ```
+
+
+
+#### *Resources Endpoint*/resources/<resource_id>
+
+##### *Resources Endpoint* (GET): /resources/<resource_id>
+
+* Parameters:
+>* headers: The response will be a json format so the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
+
+* Response:
+>* 200: JSON format of the resource asked
+
+* Example:
+
+```shell script
+curl -XGET https://<HOSTNAME>/resources/<resource_id> -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
+```
+
+##### *Resources Endpoint* (POST): /resources/<resource_id>
+The resource specified will be updated with the content within the payload
+
+* Parameters:
+>* payload: JSON format with resource content
+>* headers: The response will be a json format so the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
+
+* Response:
+>* 200: JSON format with resource data
+
+* Example:
+
+```shell script
+curl -XPOST https://<HOSTNAME>/resources/<resource_id> -d '{ "resource_scopes":[ "Authenticated"], "icon_uri": "/test", "name":"Test Service"}' -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
+```
+
+##### *Resources Endpoint* (DELETE): /resources/<resource_id>
+
+* Parameters:
+>* headers: The response will be a json format so the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
+
+* Response:
+>* 204
+
+* Example:
+
+```shell script
+curl -XDELETE https://<HOSTNAME>/resources/<resource_id> -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
+```
