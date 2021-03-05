@@ -1,6 +1,6 @@
-The following Wiki page serves as an Integration Guide for Client Applications willing to utilize OIDC and UMA standards for Authentication and Authorization.
+The following Wiki page serves as an Integration Guide for Client Applications willing to utilize the proxy protetion and resource platform for the policy enforcement point.
 
-## Authentication
+## Proxy
 ### Concepts and Approach
 
 All endpoints described in this Integration Guide can be found in the following available discovery documents:
@@ -14,8 +14,7 @@ https://<HOSTNAME>/.well-known/openid-configuration
 https://<HOSTNAME>/.well-known/uma2-configuration
 ```
 
-
-#### Authentication Flows
+#### Proxy and UMA Flows
 
 In order to interact with this service, it is necessary to implement one of the three authorization flows defined by OpenID Connect 1.0 standard: implicit flow, authorization code flow and hybrid flow.
 
