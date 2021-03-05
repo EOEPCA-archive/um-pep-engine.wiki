@@ -1,6 +1,6 @@
 The following Wiki page serves as an Integration Guide for Client Applications willing to utilize the proxy protetion and resource platform for the policy enforcement point.
 
-### Concepts and Approach
+## Concepts and Approach
 
 All endpoints described in this Integration Guide can be found in the following available discovery documents:
 
@@ -13,7 +13,7 @@ https://<HOSTNAME>/.well-known/openid-configuration
 https://<HOSTNAME>/.well-known/uma2-configuration
 ```
 
-#### Proxy and UMA Flows Endpoint
+### Proxy and UMA Flows Endpoint
 
 In order to interact with this service, it is necessary to register fist a resource with the content of the resource url to protect through the resource registration endpoint.
 The proxy afterwards will automatically check the existence of that resource in the Mongo database and decide whether or not the user has access to it.
@@ -26,16 +26,16 @@ curl https://<HOSTNAME> -d <data> -H 'Content-Type: application/json, Authorizat
 ```
 
 
-#### Resources Endpoint
+### Resources Endpoint
 
 
 In order to interact with the resources, it is mandatory an Authenticated user by giving and ID_TOKEN.
 The endponint will recive any REST request in order to insert, delete, update resources and some mandatory parameters such as:
 
 
-##### <HOSTNAME>/resources
+#### <HOSTNAME>/resources
 
-###### *Resources Endpoint* (GET): /resources
+##### *Resources Endpoint* (GET): /resources
 
 * Parameters:
 >* headers: The response will be a json format so the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
@@ -49,7 +49,7 @@ The endponint will recive any REST request in order to insert, delete, update re
 curl -XGET https://<HOSTNAME>/resources -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
 ```
 
-###### *Resources Endpoint* (POST): /resources
+##### *Resources Endpoint* (POST): /resources
 
 * Parameters:
 >* payload: JSON format with resource content
