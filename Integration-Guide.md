@@ -33,23 +33,33 @@ In order to interact with the resources, it is mandatory an Authenticated user b
 The endponint will recive any REST request in order to insert, delete, update resources and some mandatory parameters such as:
 
 
-* <HOSTNAME>/resources
+##### <HOSTNAME>/resources
 
-* *Authorization Endpoint* (GET): /resources
+* *Resources Endpoint* (GET): /resources
 
 Parameters:
 >* headers: The response will be a json format so the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
+
 Response:
->* 
+>* 200: List of resources stored and which the user has access.
 
 .Example:
 
 ```shell script
-curl -XGET https://<HOSTNAME>/resources -d 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
+curl -XGET https://<HOSTNAME>/resources -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
 ```
 
+* *Resources Endpoint* (POST): /resources
+
+Parameters:
+>* payload: JSON format with resource content
+>* headers: The response will be a json format so the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
+
+Response:
+>* 200: JSON format with resource data
+
 .Example:
 
 ```shell script
-curl https://<HOSTNAME> -d <data> -H 'Content-Type: application/json, Authorization: Bearer <id_token>'
+curl -XPOST https://<HOSTNAME>/resources -d '{ "resource_scopes":[ "Authenticated"], "icon_uri": "/test", "name":"Test Service"}' -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
 ```
