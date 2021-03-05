@@ -33,7 +33,7 @@ In order to interact with the resources, it is mandatory an Authenticated user b
 The endponint will recive any REST request in order to insert, delete, update resources and some mandatory parameters such as:
 
 
-#### <HOSTNAME>/resources
+#### *Resources Endpoint*/resources
 
 ##### *Resources Endpoint* (GET): /resources
 
