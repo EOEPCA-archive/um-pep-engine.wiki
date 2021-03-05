@@ -35,30 +35,30 @@ The endponint will recive any REST request in order to insert, delete, update re
 
 ##### <HOSTNAME>/resources
 
-* *Resources Endpoint* (GET): /resources
+###### *Resources Endpoint* (GET): /resources
 
-Parameters:
+* Parameters:
 >* headers: The response will be a json format so the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
 
-Response:
+* Response:
 >* 200: List of resources stored and which the user has access.
 
-.Example:
+* Example:
 
 ```shell script
 curl -XGET https://<HOSTNAME>/resources -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
 ```
 
-* *Resources Endpoint* (POST): /resources
+###### *Resources Endpoint* (POST): /resources
 
-Parameters:
+* Parameters:
 >* payload: JSON format with resource content
 >* headers: The response will be a json format so the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
 
-Response:
+* Response:
 >* 200: JSON format with resource data
 
-.Example:
+* Example:
 
 ```shell script
 curl -XPOST https://<HOSTNAME>/resources -d '{ "resource_scopes":[ "Authenticated"], "icon_uri": "/test", "name":"Test Service"}' -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
