@@ -4,7 +4,7 @@
 * ▶️ [Integration Guide](Integration-Guide)
 * ⏬ [Access Enforcement](Access-Enforcement)
 
-The following Wiki page serves as an Integration Guide for Client Applications willing to utilize the proxy protetion and resource platform for the policy enforcement point.
+The following Wiki page serves as an Integration Guide for Client Applications willing to utilize the proxy protection and resource platform for the policy enforcement point.
 
 ## Concepts and Approach
 
@@ -21,7 +21,7 @@ https://<HOSTNAME>/.well-known/uma2-configuration
 
 ## Proxy and UMA Flows Endpoint
 
-In order to interact with this service, it is necessary to register fist a resource with the content of the resource url to protect through the resource registration endpoint.
+In order to interact with this service, it is necessary to first register a resource, with the content of the resource url to protect, through the resource registration endpoint.
 The proxy afterwards will automatically check the existence of that resource in the Mongo database and decide whether or not the user has access to it.
 The proxy maps all possibe REST methods redirecting its call to the protected service
 
@@ -35,7 +35,7 @@ curl https://<HOSTNAME> -d <data> -H 'Content-Type: application/json, Authorizat
 ## Resources Endpoint
 
 
-In order to interact with the resources, it is mandatory an Authenticated user by giving and ID_TOKEN.
+In order to interact with the resources, it is mandatory to provide an Authenticated user by giving an ID_TOKEN.
 The endponint will recive any REST request in order to insert, delete, update resources and some mandatory parameters such as:
 
 
