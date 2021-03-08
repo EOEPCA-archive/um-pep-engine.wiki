@@ -1,3 +1,9 @@
+* ▶️ [Getting Started (this page)](Home)
+* ⏬ [Deploy and Configure the PEP](Deploy-And-Configure-the-PEP)
+* ⏬ [Platform Resource Management](Platform-Resource-Management)
+* ⏬ [Integration Guide](Integration-Guide)
+* ⏬ [Access Enforcement](Access-Enforcement)
+
 In order to initialize a local PEP instance, it will be necessary to:
 * Pre-configure the PEP
 * Build the PEP Docker Image
