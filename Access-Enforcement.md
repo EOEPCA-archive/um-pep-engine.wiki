@@ -1,8 +1,8 @@
-* ▶️ [Getting Started (this page)](Home)
+* ⏬ [Getting Started](Home)
 * ⏬ [Deploy and Configure the PEP](Deploy-And-Configure-the-PEP)
 * ⏬ [Platform Resource Management](Platform-Resource-Management)
 * ⏬ [Integration Guide](Integration-Guide)
-* ⏬ [Access Enforcement](Access-Enforcement)
+* ▶️ [Access Enforcement](Access-Enforcement)
 
 When launched, the PEP will answer to all requests that start with the configured path. These answers will come in the form of UMA tickets (if there are no RPT provided, or an invalid one is used).
 
