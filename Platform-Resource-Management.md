@@ -1,3 +1,9 @@
+* ▶️ [Getting Started (this page)](Home)
+* ⏬ [Deploy and Configure the PEP](Deploy-And-Configure-the-PEP)
+* ⏬ [Platform Resource Management](Platform-Resource-Management)
+* ⏬ [Integration Guide](Integration-Guide)
+* ⏬ [Access Enforcement](Access-Enforcement)
+
 The API will expose an endpoint to interact with the protected resource references. The main endpoints for the resource operations exposed by the API are now secured with OAuth/OIDC, it would accept both OAuth and JWT in order to authorize the user and both are expected on the header. This endpoint will be servicing on an separate port from the Access Management endpoint, so the format to access it is:
 
 <pep_host>:<resources_service_port>/resources
