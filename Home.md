@@ -3,6 +3,7 @@
 * ▶️ [Getting Started (this page)](#pep-getting-started)
 * ⏬ [Deploy and Configure the PEP](Deploy-And-Configure-the-PEP)
 * ⏬ [Platform Resource Management](Platform-Resource-Management)
+* ⏬ [Integration Guide](Integration-Guide)
 * ⏬ [Access Enforcement](Access-Enforcement)
 
 # PEP Preparation
