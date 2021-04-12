@@ -38,7 +38,8 @@ The second option is for a Helm Chart deployment which will mount the file as a 
 
 An example of default resources would be as follows:
 
-```{
+```
+{
   "default_resources": [
     {"name": "Sample Resource", resource_uri": "/", "scopes": "protected_access", "default_owner": <uuid>},
     {"name": "Sample Resource", resource_uri": "/workspace", "scopes": "protected_access", "default_owner": <uuid>}
@@ -49,12 +50,15 @@ An example of default resources would be as follows:
 * Mandatory Parameters:
 
 > name: String Value
+
 > resource_uri: String Value 
+
 > scopes: String Value
 
 * Optional Parameters (default values):
 
 > default_owner: `"0000000000000"`
+
 > description: `"Default description"`
 
 ## Usage & functionality
