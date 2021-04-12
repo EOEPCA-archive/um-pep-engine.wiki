@@ -49,17 +49,17 @@ An example of default resources would be as follows:
 
 * Mandatory Parameters:
 
-> name: String Value
+> **name**: String Value
 
-> resource_uri: String Value 
+> **resource_uri**: String Value 
 
-> scopes: String Value
+> **scopes**: String Value
 
 * Optional Parameters (default values):
 
-> default_owner: `"0000000000000"`
+> **default_owner**: String Value -> `"0000000000000"`
 
-> description: `"Default description"`
+> **description**: String Value -> `"Default description"`
 
 ## Usage & functionality
 
