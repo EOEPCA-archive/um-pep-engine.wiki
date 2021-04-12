@@ -43,7 +43,8 @@ An example of default resources would be as follows:
     {"name": "Sample Resource", resource_uri": "/", "scopes": "protected_access", "default_owner": <uuid>},
     {"name": "Sample Resource", resource_uri": "/workspace", "scopes": "protected_access", "default_owner": <uuid>}
   ]
-}```
+}
+```
 
 * Mandatory Parameters:
 
