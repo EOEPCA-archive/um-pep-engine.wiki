@@ -55,6 +55,20 @@ The endponint will recive any REST request in order to insert, delete, update re
 curl -XGET https://<HOSTNAME>/resources -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
 ```
 
+#### *Resources Endpoint* (HEAD): /resources
+
+* Parameters:
+>* headers: The response will only contain headers, but the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
+
+* Response:
+>* 200: Headers returned from the service, no body included.
+
+* Example:
+
+```shell script
+curl -I https://<HOSTNAME>/resources -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
+```
+
 #### *Resources Endpoint* (POST): /resources
 
 * Parameters:
@@ -88,6 +102,20 @@ curl -XPOST https://<HOSTNAME>/resources -d '{ "resource_scopes":[ "Authenticate
 curl -XGET https://<HOSTNAME>/resources/<resource_id> -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
 ```
 
+#### *Resources Endpoint* (HEAD): /resources/<resource_id>
+
+* Parameters:
+>* headers: The response will only contain headers, but the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
+
+* Response:
+>* 200: Headers returned from the service, no body included.
+
+* Example:
+
+```shell script
+curl -I https://<HOSTNAME>/resources/<resource_id> -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
+```
+
 #### *Resources Endpoint* (POST): /resources/<resource_id>
 The resource specified will be updated with the content within the payload
 
@@ -102,6 +130,22 @@ The resource specified will be updated with the content within the payload
 
 ```shell script
 curl -XPOST https://<HOSTNAME>/resources/<resource_id> -d '{ "resource_scopes":[ "Authenticated"], "icon_uri": "/test", "name":"Test Service"}' -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
+```
+
+#### *Resources Endpoint* (PATCH): /resources/<resource_id>
+The resource specified will be updated with the content within the payload. Currently, PATCH works the same as POST, with same call requirements.
+
+* Parameters:
+>* payload: JSON format with resource content
+>* headers: The response will be a json format so the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
+
+* Response:
+>* 200: JSON format with resource data
+
+* Example:
+
+```shell script
+curl --request PATCH https://<HOSTNAME>/resources/<resource_id> -d '{ "resource_scopes":[ "Authenticated"], "icon_uri": "/test", "name":"Test Service"}' -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
 ```
 
 #### *Resources Endpoint* (DELETE): /resources/<resource_id>
