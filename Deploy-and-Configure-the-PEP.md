@@ -29,6 +29,13 @@ The parameters that are accepted, and their meaning, are as follows:
 - **client_id**: string indicating a client_id for an already registered and configured client. **This parameter is optional**. When not supplied, the PEP will generate a new client for itself and store it in this key inside the JSON.
 - **client_secret**: string indicating the client secret for the client_id. **This parameter is optional**. When not supplied, the PEP will generate a new client for itself and store it in this key inside the JSON.
 
+### Default scopes for HTTP verbs
+
+The PEP also has a configuration file available at `config/verb_config.json` that contains the scopes that should be registered by default, with every resource, for later usage in policy verification by the PDP. These are set for the HTTP verbs of GET, HEAD, POST, PUT, PATCH and DELETE, with the current default setting being in the format protected_<verb>. The file follows the format:
+
+- **default_scopes**: A list of default scopes that will be registered for HTTP actions, for PDP functionality. These must match the scopes existing on the Login Service’s persistence repository.
+- **list of scope-action associations**: for each of the scopes specified in the above list, there will be one entry with an associanted action-id
+
 ### Default resources registration
 
 The PEP reads the definition of the default resources inserted in the database from the file located under `config/default-resources.json` of the source path, but also has its own definition under the path `charts/pep-engine/scripts/default-resources.json`.
