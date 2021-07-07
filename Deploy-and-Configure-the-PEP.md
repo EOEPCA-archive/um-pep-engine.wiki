@@ -76,6 +76,33 @@ For simplicity, docker is the best approach to run. Using Docker-Compose it is p
 ```sh
 docker-compose up
 ```
+The main flow for the compose will be first building the image (make sure you are in the folder where Dockerfile is):
+
+```sh
+docker build -t um-pep-engine .
+```
+
+Then simply run:
+```sh
+docker run -p 5567:5567 -d um-pep-engine
+```
+
+If by any reason you are unable to bind port 5567, you can use a different one:
+
+```sh
+docker run -p <desired-port>:5576 -d um-pep-engine
+```
+
+As the pep engine runs aside with a MongoDB service as sidecar in a kubernetes context, a service of the database has to be up before the pep launches. For that you can run the following command:
+
+```sh
+sudo docker run -p 27017:27017 -d mongo
+```
+
+If this is running in a development environment without proper DNS setup, add the following to your docker run command:
+```sh
+--add-host <auth-server-dns>:<your-ip>
+```
 
 When launched, the PEP will answer to all requests that start with the configured path. These answers will come in the form of UMA tickets (if there are no RPT provided, or an invalid one is used).
 In case the request is accompanied by an "Authorization: Bearer <valid_RPT>", the PEP will make a request to the resource server, for the resource located exactly at the path requested (minus the configured at config), and return the resource's server answer.
@@ -98,4 +125,4 @@ The global values used in the definition of the charts can be modified in the [v
 In order to deploy this repository with Helm Charts is needed to navigate to the ```/charts``` path within the repo.
 Run the following command specifying the name of the release:
 
-```sudo helm install --name myRelease ./pep-engine/```
+```helm install myRelease ./pep-engine/```
