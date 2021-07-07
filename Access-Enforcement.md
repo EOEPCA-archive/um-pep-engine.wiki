@@ -3,6 +3,7 @@
 * ⏬ [Platform Resource Management](Platform-Resource-Management)
 * ⏬ [Integration Guide](Integration-Guide)
 * ▶️ [Access Enforcement](Access-Enforcement)
+* ⏬ [Swagger API](Policy-Enforcement-Point-API)
 
 When launched, the PEP will answer to all requests that start with the configured path. These answers will come in the form of UMA tickets (if there are no RPT provided, or an invalid one is used).
 
