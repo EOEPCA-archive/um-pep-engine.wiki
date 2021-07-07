@@ -4,9 +4,6 @@ The endpoints are available on:
 - `http://<host>:<PEP Proxy NodePort>/swagger-ui/`
 - `http://<host>:<PEP Resources NodePort>/swagger-ui/`
 
-By default, when deploying the Policy Enforcement Point solution, the `PEP NodePort`s are set to:
-- `31707` for Proxy NodePort
-- `31709` for Resources NodePort
 
 ## Developer Notes
 For this purpose, an existing python library in PyPI was used, [flask-swagger-ui](https://pypi.org/project/flask-swagger-ui/).
