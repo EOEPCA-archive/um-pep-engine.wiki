@@ -3,6 +3,7 @@
 * ⏬ [Platform Resource Management](Platform-Resource-Management)
 * ▶️ [Integration Guide](Integration-Guide)
 * ⏬ [Access Enforcement](Access-Enforcement)
+* ⏬ [Swagger API](Policy-Enforcement-Point-API)
 
 The following Wiki page serves as an Integration Guide for Client Applications willing to utilize the proxy protection and resource platform for the policy enforcement point.
 
