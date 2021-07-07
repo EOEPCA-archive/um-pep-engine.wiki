@@ -3,6 +3,7 @@
 * ⏬ [Platform Resource Management](Platform-Resource-Management)
 * ⏬ [Integration Guide](Integration-Guide)
 * ⏬ [Access Enforcement](Access-Enforcement)
+* ⏬ [Swagger API](Policy-Enforcement-Point-API)
 
 In order to initialize a local PEP instance, it will be necessary to:
 * Pre-configure the PEP
@@ -48,8 +49,8 @@ An example of default resources would be as follows:
 ```
 {
   "default_resources": [
-    {"name": "Sample Resource", resource_uri": "/", "scopes": "protected_access", "default_owner": <uuid>},
-    {"name": "Sample Resource", resource_uri": "/workspace", "scopes": "protected_access", "default_owner": <uuid>}
+    {"name": "Sample Resource", resource_uri": "/", "scopes": "[protected_access]", "default_owner": <uuid>},
+    {"name": "Sample Resource", resource_uri": "/workspace", "scopes": "[protected_access]", "default_owner": <uuid>}
   ]
 }
 ```
