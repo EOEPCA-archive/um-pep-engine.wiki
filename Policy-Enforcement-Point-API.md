@@ -8,7 +8,7 @@
 The Policy Enforcement Point also exposes a Swagger UI solution to display the aforementioned policy endpoints. Given the separate ports for its two types of endpoints, this Swagger UI solution is also split accordingly.
 
 The endpoints are available on:
-- `http://<host>:<PEP Proxy NodePort>/swagger-ui/`
+- `http://<host>:<PEP Proxy/Authorize NodePort>/swagger-ui/`
 - `http://<host>:<PEP Resources NodePort>/swagger-ui/`
 
 
