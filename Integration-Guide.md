@@ -32,6 +32,15 @@ The proxy maps all possibe REST methods redirecting its call to the protected se
 curl https://<HOSTNAME> -d <data> -H 'Content-Type: application/json, Authorization: Bearer <id_token>'
 ```
 
+## Authorize Endpoint
+
+Introduced with v1.0, the PEP can be configured as solely an authorization API, intended to be called by an external nginx instance. In this mode, the PEP will validate rpt in received calls and generate ticket responses for UMA flow, but will defer the proxying functions to the nginx instance.
+
+.Example:
+
+```shell script
+curl https://<HOSTNAME>/authorize -d <data> -H 'Content-Type: application/json, Authorization: Bearer <id_token>'
+```
 
 ## Resources Endpoint
 
