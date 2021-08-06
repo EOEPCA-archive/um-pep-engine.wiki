@@ -27,6 +27,7 @@ The parameters that are accepted, and their meaning, are as follows:
 - **debug_mode**: Toggle on/off (bool) a debug mode of Flask. In a production environment, this should be false.
 - **resource_server_endpoint**: Complete url (with "https" and any port) of the Resource Server to protect with this PEP.
 - **rpt_limit_uses**: Number of uses for each of the RPTs.
+- **working_mode**: Either "FULL" or "PARTIAL". Introduced with v1.0 of the PEP, the "FULL" function has the PEP behave as before, but the "PARTIAL" option has it working solely as an Authorization API for an external nginx instance.
 - **client_id**: string indicating a client_id for an already registered and configured client. **This parameter is optional**. When not supplied, the PEP will generate a new client for itself and store it in this key inside the JSON.
 - **client_secret**: string indicating the client secret for the client_id. **This parameter is optional**. When not supplied, the PEP will generate a new client for itself and store it in this key inside the JSON.
 
