@@ -80,7 +80,7 @@ curl -I https://<HOSTNAME>/resources -H 'Content-Type: application/json, Authori
 ```
 
 #### *Resources Endpoint* (POST): /resources
-
+In order to register new resources the registrator must be Operator, otherwise the decision will be based on which is the owner of the resource with the previous subpath of the 'icon_uri' value. (i.e. As user I want to register `/user/my/resource`, I will be allowed only if `/user/my` is registered to my UID or just `/user`)
 * Parameters:
 >* payload: JSON format with resource content
 >* headers: The response will be a json format so the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
