@@ -1,7 +1,8 @@
 * ⏬ [Getting Started](Home)
 * ⏬ [Deploy and Configure the PEP](Deploy-And-Configure-the-PEP)
+* ⏬ [Chart Configuration](Chart-Configuration)
 * ⏬ [Platform Resource Management](Platform-Resource-Management)
-* ▶️ [Integration Guide](Integration-Guide)
+* ▶️ [Integration Guide (this page)](Integration-Guide)
 * ⏬ [Access Enforcement](Access-Enforcement)
 * ⏬ [Swagger API](Policy-Enforcement-Point-API)
 
