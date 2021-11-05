@@ -40,10 +40,6 @@ NAME                                    DESIRED   CURRENT   READY   AGE
 replicaset.apps/pep-engine-756679fd6f   1         1         1       2d21h
 ```
 
-## Connecting to the PEP
-
-1. Follow the documentation of the PEP Repository in GitHub: [Wiki Policy-Enforcement-Point](https://github.com/EOEPCA/um-pep-engine/wiki).
-
 ## Values
 
 The configuration parameters in this section control the  endpoints for poicy registration and validation utilized by the PEP instance.
