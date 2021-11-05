@@ -128,3 +128,7 @@ In order to deploy this repository with Helm Charts is needed to navigate to the
 Run the following command specifying the name of the release:
 
 ```helm install myRelease ./pep-engine/```
+
+
+
+> ⏭️ Next step: [Chart Configuration](Chart-Configuration)
