@@ -127,3 +127,7 @@ volumeClaim:
 ```
 
 
+
+
+
+> ⏭️ Next step: [Platform Resource Management](Platform-Resource-Management)
