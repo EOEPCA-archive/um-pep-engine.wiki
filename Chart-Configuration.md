@@ -1,3 +1,11 @@
+* ▶️ [Getting Started](#pep-getting-started)
+* ⏬ [Deploy and Configure the PEP](Deploy-And-Configure-the-PEP)
+* ⏬ [Chart Configuration (this page)](Chart-Configuration)
+* ⏬ [Platform Resource Management](Platform-Resource-Management)
+* ⏬ [Integration Guide](Integration-Guide)
+* ⏬ [Access Enforcement](Access-Enforcement)
+* ⏬ [Swagger API](Policy-Enforcement-Point-API)
+
 # HELM Chart for the Policy Enforcement Point (PEP)
 
 ## Prerequisites
