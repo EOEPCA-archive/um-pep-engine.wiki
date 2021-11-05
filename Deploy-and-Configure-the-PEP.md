@@ -1,5 +1,6 @@
-* ⏬ [Getting Started](Home)
-* ▶️ [Deploy and Configure the PEP](Deploy-And-Configure-the-PEP)
+* ▶️ [Getting Started](#pep-getting-started)
+* ⏬ [Deploy and Configure the PEP (this page)](Deploy-And-Configure-the-PEP)
+* ⏬ [Chart Configuration](Chart-Configuration)
 * ⏬ [Platform Resource Management](Platform-Resource-Management)
 * ⏬ [Integration Guide](Integration-Guide)
 * ⏬ [Access Enforcement](Access-Enforcement)
