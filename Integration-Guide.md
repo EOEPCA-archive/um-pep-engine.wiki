@@ -172,3 +172,9 @@ curl --request PATCH https://<HOSTNAME>/resources/<resource_id> -d '{ "resource_
 ```shell script
 curl -XDELETE https://<HOSTNAME>/resources/<resource_id> -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
 ```
+
+
+
+
+
+> ⏭️ Next step: [Access Enforcement](Access-Enforcement)
