@@ -80,6 +80,23 @@ curl -XGET https://<HOSTNAME>/resources -H 'Content-Type: application/json, Auth
 curl -I https://<HOSTNAME>/resources -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
 ```
 
+#### *Resources Endpoint* (GET): /resources?path=<PATH>
+
+* Parameters:
+>* headers: The response will be a json format so the Content-Type must be set to application/json and the Authorization must include an ID_TOKEN from the user
+
+* Args:
+>* path: The reverse match url can be specified as an argument in the url to return the matched resource of that value.
+
+* Response:
+>* 200: List of resources stored and which the user has access.
+
+* Example:
+
+```shell script
+curl -XGET https://<HOSTNAME>/resources?path=<PATH> -H 'Content-Type: application/json, Authorization: Bearer <ID_TOKEN>'
+```
+
 #### *Resources Endpoint* (POST): /resources
 In order to register new resources the registrator must be Operator, otherwise the decision will be based on which is the owner of the resource with the previous subpath of the 'icon_uri' value. (i.e. As user I want to register `/user/my/resource`, I will be allowed only if `/user/my` is registered to my UID or just `/user`)
 * Parameters:
