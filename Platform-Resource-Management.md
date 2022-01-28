@@ -22,13 +22,17 @@ usage: management_tools [-h] [-u USER] [-r RESOURCE] [-a] action
 Operational management of resources.
 
 positional arguments:
-  action                Operation to perform: list/remove
+  action                Operation to perform: list/remove import/export
 
 optional arguments:
   -h, --help            show this help message and exit
   -u USER, --user USER  Filter action by user ID (uuid)
   -r RESOURCE, --resource RESOURCE
                         Filter action by resource ID (uuid)
+  -p PATH, --path PATH
+                        Export/import the resources collection into/from the specified path
+  -t TOKEN, --token TOKEN
+                        Export/import the rpt tokens collection into/from the specified path
   -a, --all             Apply action to all resources.
 ```
 
